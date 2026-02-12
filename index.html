@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="status">Document</title>
+</head>
+<body>
+    <button id="on" onclick="turnOn()">Turn on</button>
+    <button id="off" onclick="turnOff()">Turn off</button>
+    <button onclick="window.print()">Content</button>
+    <img id="img" src="off.png">
+    <script>
+        function turnOn() {
+            window.alert("Bulb ON");
+            document.getElementById('img').src="on.png";
+            document.getElementById('status').innerText="Bulb is ON";
+            // document.getElementById('on').innerHTML="Turn off";
+        }
+
+        function turnOff() {
+            window.alert("Bulb OFF");
+            document.getElementById('img').src="off.png";
+            document.getElementById('status').innerHTML="Bulb is OFF";
+            // document.getElementById('off').innerHTML="Turn on";
+        }
+    </script>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
